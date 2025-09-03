@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+body{
+    font-family: 'Hiragino Kaku Gothic Pro', 'Meiryo', 'sans-serif';
+    font-size: 15px;
+    border-top: 10px solid #79a1b7 !important;
+}
+
+a{
+
+    color: #333
+}
+
+.logo{
+    text-align: center;
+}
+
+.logo img{
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.w_inner{
+    width: 1400px;
+    margin: 0 auto;
+}
+
+.header ul{
+    display: flex;
+
+}
+
+.header ul li{
+    width: 800px;
+    text-align: center;
+    border-right: 1px solid #ddd;
+}
+
+.header ul li :first-child{
+    border-left: 1px solid #ddd;
+
+}
+
+.header ul li a{
+    display: block;
+}
+.container_service .service{
+    width: 380px;
+}
+
+.container_service .service_block{
+    display: flex;
+    justify-tracks: space-between;
+    text-align: center;
+}
+
+.container_service h2{
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.container_service img{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.container_service .ttl{
+    font-weight: bold;
+    font-size: 18px;
+}
+.container_service .explain{
+    margin-bottom: 20px;
+}
+.container_service .service a {
+    background: #79a1b7;
+    counter-reset: #fff;
+    padding: 15px 20px 12px;
+}
+
+
